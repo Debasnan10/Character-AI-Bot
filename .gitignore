@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+.direnv/
+*.egg-info/
+*.egg
+dist/
+build/
+wheels/
+*.whl
+.tox/
+.nox/
+.hypothesis/
+.pytest_cache/
+coverage.xml
+.coverage
+.cache/
+nosetests.xml
+*.so
+*.a
+*.dll
+*.dylib
+.DS_Store
